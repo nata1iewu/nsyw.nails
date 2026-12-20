@@ -1,4 +1,5 @@
 import { Cormorant_Garamond, Great_Vibes, EB_Garamond } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const display = Cormorant_Garamond({
@@ -30,7 +31,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${display.variable} ${script.variable} ${body.variable}`}>
-      <body className="bg-stone text-ink font-body text-[17px] antialiased">{children}</body>
+      <body className="bg-stone text-ink font-body text-[17px] antialiased">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
