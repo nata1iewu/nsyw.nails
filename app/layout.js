@@ -1,6 +1,5 @@
 import { Cormorant_Garamond, Great_Vibes, EB_Garamond } from "next/font/google";
 import "./globals.css";
-import { Analytics } from "@vercel/analytics/next";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL, SITE_DESCRIPTION, BUSINESS_NAME, siteJsonLd } from "@/lib/seo";
 
